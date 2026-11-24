@@ -8,5 +8,5 @@
 </template>
 
 <script setup lang="ts">
-useHead({ titleTemplate: (title?: string) => (title ? `${title} - Вишлист` : 'Вишлист') })
+useHead({ titleTemplate: (title?: string | null): string => (title ? `${title} - Вишлист` : 'Вишлист') })
 </script>

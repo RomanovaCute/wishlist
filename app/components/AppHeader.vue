@@ -44,7 +44,7 @@
 <script setup lang="ts">
 const { loggedIn, user, clear } = useUserSession()
 
-async function logout() {
+async function logout(): Promise<void> {
   await clear()
   await navigateTo('/')
 }

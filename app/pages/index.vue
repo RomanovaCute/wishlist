@@ -7,9 +7,11 @@
 </template>
 
 <script setup lang="ts">
+import type { ButtonProps } from '@nuxt/ui'
+
 const { loggedIn } = useUserSession()
 
-const links = computed(() => [
+const links = computed((): ButtonProps[] => [
   loggedIn.value
     ? { label: 'Мои вишлисты', to: '/lists', icon: 'i-lucide-list' }
     : { label: 'Войти через GitHub', to: '/auth/github', external: true, icon: 'i-simple-icons-github' },

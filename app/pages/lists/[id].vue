@@ -61,12 +61,12 @@ if (error.value) {
   throw createError({ statusCode: error.value.statusCode, message: 'Вишлист не найден', fatal: true })
 }
 
-useSeoMeta({ title: () => wishlist.value?.title })
+useSeoMeta({ title: (): string | undefined => wishlist.value?.title })
 
 const deleteOpen = ref(false)
 const deleting = ref(false)
 
-async function deleteWishList() {
+async function deleteWishList(): Promise<void> {
   deleting.value = true
   try {
     await $fetch(`/api/wishlists/${route.params.id}`, { method: 'DELETE' })

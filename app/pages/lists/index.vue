@@ -63,7 +63,7 @@ const { data: wishlists } = await useFetch('/api/wishlists')
 
 const state = reactive({ title: '' })
 
-async function create() {
+async function create(): Promise<void> {
   try {
     const wishlist = await $fetch('/api/wishlists', { method: 'POST', body: state })
     await navigateTo(`/lists/${wishlist.id}`)
