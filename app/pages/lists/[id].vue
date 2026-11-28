@@ -125,14 +125,16 @@
       <template #body>
         <GiftForm
           :gift="editedGift"
+          template
           @submit="saveGift"
         />
       </template>
     </UModal>
+
     <UModal
       v-model:open="giftDeleteOpen"
       title="Удалить подарок?"
-      description="Подарок удалится насовсем, отменить это будет нельзя"
+      :description="`${giftToDelete?.title} удалится насовсем, отменить это будет нельзя!`"
       :ui="{ footer: 'justify-end' }"
     >
       <template #footer>
