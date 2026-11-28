@@ -15,6 +15,13 @@
       "when": 1794480167448,
       "tag": "0001_magenta_loki",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1795512761630,
+      "tag": "0002_large_blazing_skull",
+      "breakpoints": true
     }
   ]
 }
