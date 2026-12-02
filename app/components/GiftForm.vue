@@ -61,12 +61,7 @@
 
 <script setup lang="ts">
 const props = defineProps<{
-  gift?: {
-    title: string
-    url: string | null
-    price: number | null
-    note: string | null
-  }
+  gift?: GiftFields
 }>()
 
 const emit = defineEmits<{
