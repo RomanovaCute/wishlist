@@ -24,7 +24,7 @@
         icon="i-lucide-trash-2"
         label="Удалить"
         color="error"
-        varian="soft"
+        variant="soft"
         @click="deleteOpen = true"
       />
     </div>
@@ -125,7 +125,6 @@
       <template #body>
         <GiftForm
           :gift="editedGift"
-          template
           @submit="saveGift"
         />
       </template>
@@ -186,6 +185,10 @@ async function deleteWishList(): Promise<void> {
   catch (error) {
     const message = (error as { data?: { message?: string } }).data?.message
     toast.add({ title: message ?? 'Не удалось удалить вишлист', color: 'error' })
+  }
+  finally {
+    deleting.value = false
+    deleteOpen.value = false
   }
 }
 
