@@ -1,7 +1,7 @@
 <template>
   <UPageHero
     title="Вишлист без сюрпризов"
-    description="Соберите подарки в список и поделитесь ссылкой. Друзья бронируют подарки, а вы не узнаете, кто что выбрал"
+    :description="description"
     :links="links"
   />
 </template>
@@ -10,6 +10,18 @@
 import type { ButtonProps } from '@nuxt/ui'
 
 const { loggedIn } = useUserSession()
+const config = useRuntimeConfig()
+
+const description = 'Выберите подарок и забронируйте его, чтобы не подарить то же, что и другие'
+
+useSeoMeta({
+  ogTitle: 'Вишлист',
+  description,
+  ogDescription: description,
+  ogImage: `${config.public.siteUrl}/og.png`,
+  ogSiteName: 'Вишлист',
+  twitterCard: 'summary_large_image',
+})
 
 const links = computed((): ButtonProps[] => [
   loggedIn.value
