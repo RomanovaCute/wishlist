@@ -6,7 +6,13 @@ export default defineEventHandler(async (event: H3Event): Promise<WishlistSummar
   const { user } = await requireUserSession(event)
 
   return db
-    .select({ id: tables.wishlists.id, title: tables.wishlists.title })
+    .select({
+      id: tables.wishlists.id,
+      title: tables.wishlists.title,
+      emoji: tables.wishlists.emoji,
+      color: tables.wishlists.color,
+      eventDate: tables.wishlists.evetnDate,
+    })
     .from(tables.wishlists)
     .where(eq(tables.wishlists.userId, user.id))
     .orderBy(desc(tables.wishlists.id))
