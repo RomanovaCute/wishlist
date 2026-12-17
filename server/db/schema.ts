@@ -23,7 +23,7 @@ export const wishlists = sqliteTable('wishlists', {
   slug: text().notNull().unique(),
   emoji: text({ enum: wishlistEmojis }).notNull().default('🎁'),
   color: text({ enum: wishlistColors }).notNull().default('rose'),
-  evetnDate: text(),
+  eventDate: text(),
   createdAt: createdAt(),
 }, table => [
   index('wishlists_user_id_idx').on(table.userId),

@@ -69,7 +69,7 @@
       >
         <GiftCard :gift="gift">
           <template #actions>
-            <Ubadge
+            <UBadge
               v-if="gift.reserved"
               label="Забронирован"
               color="neutral"

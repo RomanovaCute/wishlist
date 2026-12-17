@@ -11,7 +11,7 @@ export default defineEventHandler(async (event: H3Event): Promise<WishlistSummar
       title: tables.wishlists.title,
       emoji: tables.wishlists.emoji,
       color: tables.wishlists.color,
-      eventDate: tables.wishlists.evetnDate,
+      eventDate: tables.wishlists.eventDate,
     })
     .from(tables.wishlists)
     .where(eq(tables.wishlists.userId, user.id))

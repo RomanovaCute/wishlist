@@ -1,0 +1,1 @@
+ALTER TABLE `wishlists` RENAME COLUMN "evetn_date" TO "event_date";

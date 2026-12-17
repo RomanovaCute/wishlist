@@ -36,6 +36,13 @@
       "when": 1797417499905,
       "tag": "0004_worthless_santa_claus",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1797496816543,
+      "tag": "0005_free_proemial_gods",
+      "breakpoints": true
     }
   ]
 }

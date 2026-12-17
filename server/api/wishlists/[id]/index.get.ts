@@ -17,7 +17,7 @@ export default defineEventHandler(async (event) => {
     slug: wishlist?.slug,
     emoji: wishlist?.emoji,
     color: wishlist?.color,
-    eventDate: wishlist?.evetnDate,
+    eventDate: wishlist?.eventDate,
     gifts: gifts.map(({ reservationToken, ...gift }) => ({
       ...gift,
       reserved: reservationToken !== null,
